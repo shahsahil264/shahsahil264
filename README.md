@@ -38,4 +38,3 @@ I'm also interested in **AI tooling and developer automation**, working with cod
 
 Happy to chat about cloud-native systems, chaos engineering, AI tooling, and open source.
 
-[Explore my public contributions](https://github.com/pulls?q=is%3Apr+author%3Ashahsahil264+is%3Apublic)
