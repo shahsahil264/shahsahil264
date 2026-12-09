@@ -45,9 +45,3 @@ I enjoy building reliable cloud-native systems, collaborating in open source, an
 </p>
 
 Kubernetes · Go · Python · TypeScript · Git · GitHub Actions
-
-## Let's Connect
-
-Happy to chat about cloud-native systems, chaos engineering, AI tooling, and open source.
-
-[Start a conversation on GitHub](https://github.com/shahsahil264/shahsahil264/issues/new)
