@@ -26,8 +26,8 @@ I'm also interested in **AI tooling and developer automation**, working with cod
 
 | | Focus |
 | :--- | :--- |
-| 🔴 **[OpenShift](https://github.com/openshift)** | My primary engineering work, focusing on platform reliability, security, and developer experience. |
-| 🐙 **[Krkn](https://github.com/krkn-chaos)** | Maintaining and improving the ecosystem to help teams test resilience and understand failure. |
+| <img src="https://raw.githubusercontent.com/openshift/console/4fb31a5618b42167997419ffc84a52146628fc24/frontend/public/imgs/logos/openshift.svg" height="24" alt="OpenShift logo" /> **[OpenShift](https://github.com/openshift)** | My primary engineering work, focusing on platform reliability, security, and developer experience. |
+| <img src="https://raw.githubusercontent.com/krkn-chaos/website/ae45786d4213870d54390746d31b5f70f4c139ba/static/img/2024_krkn_logo__Krkn_Full.svg" height="24" alt="Krkn logo" /> **[Krkn](https://github.com/krkn-chaos)** | Maintaining and improving the ecosystem to help teams test resilience and understand failure. |
 | 🤖 **AI & Automation** | Building and connecting tools that make engineering workflows simpler and more productive. |
 
 ## Tools & Technologies
