@@ -16,31 +16,38 @@
 
 ---
 
-I'm a software engineer at **Red Hat**, working on **[OpenShift](https://github.com/openshift)**. I enjoy solving cloud-native engineering problems and building tools that make systems more reliable and everyday development easier.
+I'm a software engineer at **Red Hat**, working on **[OpenShift](https://github.com/openshift)**, and a **maintainer of [Krkn](https://github.com/krkn-chaos)** alongside my OpenShift work.
 
-Alongside my OpenShift work, I'm a **maintainer of [Krkn](https://github.com/krkn-chaos)**, an open-source chaos engineering toolkit for Kubernetes. I work across the Krkn ecosystem, from features and integrations to automation, documentation, and the community experience.
-
-I'm also interested in **AI tooling and developer automation**, working with coding agents, MCP integrations, and AI-assisted workflows to reduce repetitive work and turn ideas into useful tools.
+I enjoy building reliable cloud-native systems, collaborating in open source, and exploring **AI tooling and automation** that make everyday engineering easier.
 
 ## What I Work On
 
-| | Focus |
+| Area | Focus |
 | :--- | :--- |
 | <img src="https://raw.githubusercontent.com/openshift/console/4fb31a5618b42167997419ffc84a52146628fc24/frontend/public/imgs/logos/openshift.svg" height="24" alt="OpenShift logo" /> **[OpenShift](https://github.com/openshift)** | My primary engineering work, focusing on platform reliability, security, and developer experience. |
-| <img src="https://raw.githubusercontent.com/krkn-chaos/website/ae45786d4213870d54390746d31b5f70f4c139ba/static/img/2024_krkn_logo__Krkn_Full.svg" height="24" alt="Krkn logo" /> **[Krkn](https://github.com/krkn-chaos)** | Maintaining and improving the ecosystem to help teams test resilience and understand failure. |
-| 🤖 **AI & Automation** | Building and connecting tools that make engineering workflows simpler and more productive. |
+| <img src="https://raw.githubusercontent.com/krkn-chaos/website/ae45786d4213870d54390746d31b5f70f4c139ba/static/img/2024_krkn_logo__Krkn_Full.svg" height="24" alt="Krkn logo" /> **[Krkn](https://github.com/krkn-chaos)** | Maintaining and improving the chaos engineering ecosystem across features, integrations, automation, documentation, and community. |
+| 🤖 **AI & Automation** | Building and connecting AI tools, coding agents, MCP integrations, and workflows that reduce repetitive engineering work. |
 
 ## Tools & Technologies
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=kubernetes,go,python,typescript,git,githubactions&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=kubernetes,go,python,typescript,git,githubactions&theme=light" />
-  <img src="https://skillicons.dev/icons?i=kubernetes,go,python,typescript,git,githubactions&theme=light" alt="Kubernetes, Go, Python, TypeScript, Git, and GitHub Actions" />
-</picture>
+<p>
+  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Kubernetes.svg" width="40" height="40" alt="Kubernetes" title="Kubernetes" />
+  &nbsp;
+  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/GoLang.svg" width="40" height="40" alt="Go" title="Go" />
+  &nbsp;
+  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Python-Dark.svg" width="40" height="40" alt="Python" title="Python" />
+  &nbsp;
+  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/TypeScript.svg" width="40" height="40" alt="TypeScript" title="TypeScript" />
+  &nbsp;
+  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Git.svg" width="40" height="40" alt="Git" title="Git" />
+  &nbsp;
+  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/GithubActions-Dark.svg" width="40" height="40" alt="GitHub Actions" title="GitHub Actions" />
+</p>
 
----
+Kubernetes · Go · Python · TypeScript · Git · GitHub Actions
 
 ## Let's Connect
 
 Happy to chat about cloud-native systems, chaos engineering, AI tooling, and open source.
 
+[Start a conversation on GitHub](https://github.com/shahsahil264/shahsahil264/issues/new)
